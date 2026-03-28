@@ -1,0 +1,29 @@
+# .NET
+**/bin/
+**/obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+
+# SQLite (local dev DB — recreate with migrations)
+**/workshop.db
+**/workshop.db-shm
+**/workshop.db-wal
+
+# Node / Vite
+WorkshopFrontEnd/node_modules/
+WorkshopFrontEnd/dist/
+WorkshopFrontEnd/.env
+WorkshopFrontEnd/.env.*
+WorkshopFrontEnd/*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/

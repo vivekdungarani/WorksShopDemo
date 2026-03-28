@@ -1,0 +1,22 @@
+@host = http://localhost:5171
+
+GET {{host}}/api/customers
+
+###
+GET {{host}}/api/vehicles/by-customer/1
+
+###
+GET {{host}}/api/vehicles/due-for-service
+
+###
+GET {{host}}/api/bookings/availability?date=2026-03-28
+
+###
+POST {{host}}/api/bookings
+Content-Type: application/json
+
+{
+  "vehicleId": 1,
+  "bookingDate": "2026-03-30",
+  "slotIndex": 0
+}
