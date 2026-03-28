@@ -1,5 +1,7 @@
 # Automotive Workshop
 
+**Repository:** [github.com/vivekdungarani/WorksShopDemo](https://github.com/vivekdungarani/WorksShopDemo)
+
 ## What we built
 
 - **Backend:** ASP.NET Core Web API, **SQLite** + Entity Framework Core, **integer** auto-increment IDs.
