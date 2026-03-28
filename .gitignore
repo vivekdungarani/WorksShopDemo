@@ -7,11 +7,6 @@
 *.sln.docstates
 .vs/
 
-# SQLite (local dev DB — recreate with migrations)
-**/workshop.db
-**/workshop.db-shm
-**/workshop.db-wal
-
 # Node / Vite
 WorkshopFrontEnd/node_modules/
 WorkshopFrontEnd/dist/
